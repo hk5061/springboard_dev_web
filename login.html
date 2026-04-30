@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Login - ARENA</title>
+    <link rel="stylesheet" href="./css/style.css">
+</head>
+<body>
+
+    <section id="login-screen" class="screen active">
+        <div class="login-container">
+            <h1 class="logo-large">ARENA</h1>
+            <p class="login-subtitle">Connect with friends and start playing</p>
+            
+            <div class="social-login-group">
+                <button class="btn-social btn-kakao" id="btn-kakao">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M12 3c-4.97 0-9 3.185-9 7.115 0 2.557 1.707 4.8 4.316 6.091l-1.091 4.01c-.105.385.123.774.509.873.125.032.253.042.378.026l4.736-3.151c.381.042.768.066 1.152.066 4.97 0 9-3.185 9-7.115S16.97 3 12 3z"/></svg>
+                    Kakao Login
+                </button>
+                <button class="btn-social btn-apple" id="btn-apple">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M17.05 20.28c-.96.95-2.04 1.72-3.23 1.72-1.16 0-1.54-.71-2.91-.71-1.35 0-1.78.7-2.9.7-1.15 0-2.31-.83-3.26-1.78-1.93-1.94-3.41-5.46-3.41-8.73 0-3.25 1.69-5.18 3.32-5.18 1.09 0 1.95.66 2.62.66.66 0 1.63-.73 2.84-.73 1.2 0 2.26.6 2.94 1.48-2.61 1.54-2.18 5.16.48 6.22-.61 1.51-1.42 3.03-2.49 4.35zm-2.03-15.65c0 .66-.27 1.3-.74 1.77-.92.93-2.3.93-3.23 0-.01-.01-.01-.02-.02-.03-.01-.62.24-1.25.74-1.75.92-.92 2.3-.92 3.23 0 .01.01.01.02.02.01z"/></svg>
+                    Apple Login
+                </button>
+            </div>
+
+
+        </div>
+    </section>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const kakaoLogin = document.getElementById('btn-kakao');
+            const appleLogin = document.getElementById('btn-apple');
+
+            const handleLogin = () => {
+                // 로그인 시뮬레이션 후 메인 페이지로 이동
+                window.location.href = 'main.html';
+            };
+
+            kakaoLogin.addEventListener('click', handleLogin);
+            appleLogin.addEventListener('click', handleLogin);
+        });
+    </script>
+</body>
+</html>
